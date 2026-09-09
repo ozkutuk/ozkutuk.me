@@ -17,6 +17,7 @@ and my systems decentralized.
 
 ## Online presence
 
+- **codeberg:** [@ozkutuk][codeberg-profile]
 - **github:** [@ozkutuk][gh-profile]
 
 **feeds:** [json feed][jsonfeed] • [atom][atom] • [rss][rss]
@@ -26,3 +27,4 @@ and my systems decentralized.
 [rss]: /rss.xml
 [pgpkey]: /DAA0CE3407FB8F8C2B74DBB82759D1BC5A8659A8.asc
 [gh-profile]: https://github.com/ozkutuk
+[codeberg-profile]: https://codeberg.org/ozkutuk
