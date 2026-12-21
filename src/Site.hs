@@ -9,17 +9,16 @@ import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Text.IO qualified as T
 import Hakyll
+import System.Environment qualified as Env
 import System.FilePath qualified as File
 import System.IO (BufferMode (..), Handle, hSetBuffering)
 import System.Process.Typed qualified as Process
 import Text.Pandoc qualified as Pandoc
 import Text.Pandoc.Highlighting qualified as Pandoc
 import Text.Pandoc.Options (
-  HTMLMathMethod (..),
   WriterOptions (..),
  )
 import Text.Pandoc.Walk qualified as Pandoc
-import qualified System.Environment as Env
 
 pandocCodeStyle :: Pandoc.Style
 pandocCodeStyle = Pandoc.kate
@@ -27,8 +26,8 @@ pandocCodeStyle = Pandoc.kate
 hakyllWriterOptions :: WriterOptions
 hakyllWriterOptions =
   defaultHakyllWriterOptions
-    { writerHTMLMathMethod = KaTeX ""
-    , writerHighlightStyle = Just pandocCodeStyle
+    { writerMathMethod = Pandoc.KaTeX ""
+    , writerHighlightMethod = Pandoc.Skylighting pandocCodeStyle
     }
 
 blogRoot :: String
